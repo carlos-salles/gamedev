@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+:root {
+    --paper-white: #f5f5f5;
+    --paper-gray: #91a3aa;
+    --paper-blue: #4c5671;
+    --paper-black: #050505;
+    background-color: var(--paper-black);
+    border-color: var(--paper-white);
+    color: var(--paper-white);
+    font-size: large;
+    font-family: 'Pixelify Sans', 'Courier New', Courier, monospace;
+}
+
+
+.container {
+    border: 2px solid;
+    padding: 2px;
+}
+.center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
